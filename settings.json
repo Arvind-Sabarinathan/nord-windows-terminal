@@ -1,0 +1,150 @@
+{
+  "$help": "https://aka.ms/terminal-documentation",
+  "$schema": "https://aka.ms/terminal-profiles-schema",
+
+  "alwaysShowNotificationIcon": false,
+  "copyFormatting": "none",
+  "copyOnSelect": true,
+  "defaultProfile": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+  "historySize": 9000,
+  "showTabsInTitlebar": true,
+  "useAcrylicInTabRow": true,
+
+  "actions": [
+    {
+      "id": "copy",
+      "command": {
+        "action": "copy",
+        "singleLine": false
+      }
+    },
+    {
+      "id": "paste",
+      "command": "paste"
+    },
+    {
+      "id": "find",
+      "command": "find"
+    },
+    {
+      "id": "splitPaneDuplicate",
+      "command": {
+        "action": "splitPane",
+        "split": "auto",
+        "splitMode": "duplicate"
+      }
+    }
+  ],
+
+  "keybindings": [
+    {
+      "id": "copy",
+      "keys": "ctrl+shift+c"
+    },
+    {
+      "id": "paste",
+      "keys": "ctrl+shift+v"
+    },
+    {
+      "id": "find",
+      "keys": "ctrl+shift+f"
+    },
+    {
+      "id": "splitPaneDuplicate",
+      "keys": "alt+shift+d"
+    }
+  ],
+
+  "newTabMenu": [
+    {
+      "type": "remainingProfiles"
+    }
+  ],
+
+  "profiles": {
+    "defaults": {
+      "colorScheme": "Nord",
+      "cursorShape": "vintage",
+      "cursorHeight": 32,
+      "opacity": 100,
+      "padding": "25",
+      "startingDirectory": "%USERPROFILE%",
+      "useAcrylic": false,
+      "font": {
+        "face": "Fira Code",
+        "features": {
+          "liga": 1
+        }
+      }
+    },
+
+    "list": [
+      {
+        "name": "Command Prompt",
+        "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+        "commandline": "%SystemRoot%\\System32\\cmd.exe",
+        "hidden": false
+      },
+      {
+        "name": "Windows PowerShell",
+        "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+        "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+        "hidden": false
+      },
+      {
+        "name": "Developer Command Prompt for VS 2022",
+        "guid": "{ef5cbe2c-6ed3-5609-b6e3-4cd63f2124eb}",
+        "source": "Windows.Terminal.VisualStudio",
+        "hidden": false
+      },
+      {
+        "name": "Developer PowerShell for VS 2022",
+        "guid": "{1f64ec15-872a-5203-81f0-b95dcdb1b172}",
+        "source": "Windows.Terminal.VisualStudio",
+        "hidden": false
+      },
+      {
+        "name": "Developer Command Prompt for VS 2019",
+        "guid": "{7b65f179-b6b0-5ffb-a319-afe4abd8e2c0}",
+        "source": "Windows.Terminal.VisualStudio",
+        "hidden": false
+      },
+      {
+        "name": "Developer PowerShell for VS 2019",
+        "guid": "{8a4d10c5-1912-5b19-9987-7beb0aa9805b}",
+        "source": "Windows.Terminal.VisualStudio",
+        "hidden": false
+      }
+    ]
+  },
+
+  "schemes": [
+    {
+      "name": "Nord",
+      "background": "#2E3440",
+      "foreground": "#D8DEE9",
+      "selectionBackground": "#434C5E",
+      "cursorColor": "#81A1C1",
+
+      "black": "#3B4252",
+      "red": "#BF616A",
+      "green": "#A3BE8C",
+      "yellow": "#EBCB8B",
+      "blue": "#81A1C1",
+      "purple": "#B48EAD",
+      "cyan": "#88C0D0",
+      "white": "#E5E9F0",
+
+      "brightBlack": "#4C566A",
+      "brightRed": "#BF616A",
+      "brightGreen": "#A3BE8C",
+      "brightYellow": "#EBCB8B",
+      "brightBlue": "#81A1C1",
+      "brightPurple": "#B48EAD",
+      "brightCyan": "#8FBCBB",
+      "brightWhite": "#ECEFF4"
+    }
+  ],
+
+  "themes": []
+}
